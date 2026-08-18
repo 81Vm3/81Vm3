@@ -1,12 +1,13 @@
 
-<h1 align="left" id="macropower-title">Ciallo~ I'm Blume</h1>  
+<h1 align="left" id="macropower-title">👾 Ciallo~ I'm Blume</h1>  
 
 <a href="#81vm3-title">
 
 </a>
 <h3 align="left">C++/Go developer</h3>
-<br>
-<br>
+
+![GitHubCard profile card for 81vm3](https://githubcard.com/g/JSMK7ksEOfDZYig9.svg)
+
 <p align="left">
   <a href="https://github.com/81Vm3/81Vm3">
     <img src="https://komarev.com/ghpvc/?username=81Vm3" alt="page views" />
@@ -18,12 +19,9 @@
     <img alt="Codeforces" src="https://img.shields.io/badge/Codeforces-0x22-green?logo=codeforces">
   </a>
 </p>
-<br>
 
 ## Favorite Tech
-
 > Tools, languages, and other things that I like to work with.
-
 ### Backend
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
@@ -51,7 +49,7 @@
 ![RAG](https://img.shields.io/badge/RAG-FF6B6B?style=flat)
 
 
-<h2 align="left" id="81vm3">Get in touch</h2>
+<h2 align="left" id="81vm3">💬 Get in touch</h2>
 
  <img src="./img/miao.gif"  width="128" height="128" align="right"/>
 
