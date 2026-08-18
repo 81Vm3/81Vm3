@@ -6,9 +6,10 @@
 </a>
 <h3 align="left">C++/Go developer</h3>
 
-![GitHubCard profile card for 81vm3](https://githubcard.com/g/JSMK7ksEOfDZYig9.svg)
-
-<p align="left">
+<p align="middle">
+<img src="https://githubcard.com/g/JSMK7ksEOfDZYig9.svg" alt="page views" />
+  <br>
+  <br>
   <a href="https://github.com/81Vm3/81Vm3">
     <img src="https://komarev.com/ghpvc/?username=81Vm3" alt="page views" />
   </a>
