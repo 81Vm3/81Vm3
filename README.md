@@ -4,13 +4,11 @@
 
 </div>
 
-# Hi There! 👋 I'm Blume
+# 👾 WHO AM I
 
 > A Full-Stack Developer who loves backend engineering, distributed systems and AI agents.
 > 
 > Also a game modder, game server developer
-
----
 
 ## 📊 GitHub Stats
 
@@ -47,8 +45,6 @@
 ### Frontend
 ![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=flat&logo=vue.js&logoColor=4FC08D) ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white) ![Pinia](https://img.shields.io/badge/Pinia-2C3E50?style=flat&logo=vuedotjs&logoColor=4FC08D)
 
----
-
 ## 🌟 What I'm Working On
 
 - Building distributed systems and microservices with Go and C++
@@ -56,23 +52,15 @@
 - Exploring high-performance backend infrastructure and network programming
 - Learning and experimenting with new technologies
 
----
-
-## 📫 Get in touch
-
- <img src="./img/miao.gif"  width="128" height="128" align="right"/>
+## 💬 CONTACT
 
 - GitHub: https://github.com/81Vm3
 - Email: p3g4sus@foxmail.com
 - Bilibili: https://space.bilibili.com/95131565
 - QQ: 3417512908
 
----
-
 <div align="center">
 
 **"Code is like humor. When you have to explain it, it's bad."** - Cory House
-
-Made with ❤️ by Blume
 
 </div>
