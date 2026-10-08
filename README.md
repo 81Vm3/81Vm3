@@ -18,7 +18,6 @@
 
 ![GitHub Trophies](https://trophy.ryglcloud.net/?username=81Vm3&theme=radical&no-frame=false&no-bg=false&margin-w=4&rank=-C,-%3F&column=-1)
 
-![GitHub Streak](https://streak-stats.demolab.com?user=81Vm3&theme=radical&hide_border=false)
 
 </div>
 
