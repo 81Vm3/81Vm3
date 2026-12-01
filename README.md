@@ -1,76 +1,64 @@
-<div align="center">
+<p align="center">
+  <picture>
+    <source media="(max-width: 540px), (min-width: 768px) and (max-width: 834px)" srcset="assets/profile/hero-narrow-dark.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/profile/hero-dark.svg">
+    <img src="assets/profile/hero-light.svg" width="846" alt="A terminal session: ASCII stars accelerate into a warp jump, then the prompt runs whoami and block letters 81VM3 decode into BLUME. Below: Full-Stack Developer; backend engineering · distributed systems · AI agents. A shaded ASCII crystal rotates beside the name.">
+  </picture>
+</p>
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Blume&fontSize=70&fontColor=ffffff&fontAlignY=35&desc=Full-Stack%20%C2%B7%20Go%2FC%2B%2B%20%C2%B7%20AI&descAlignY=58&descSize=18&animation=fadeIn)
+<p align="center">
+  <a href="https://github.com/81Vm3">github</a> ·
+  <a href="mailto:p3g4sus@foxmail.com">email</a> ·
+  <a href="https://space.bilibili.com/95131565">bilibili</a> ·
+  <span>qq 3417512908</span>
+</p>
 
-</div>
+<p align="center"><a href="https://github.com/81Vm3/RakMagic"><picture><source
+    media="(prefers-color-scheme: dark)" srcset="assets/profile/tile-rakmagic-dark.svg"><img
+    src="assets/profile/tile-rakmagic-light.svg" width="282" alt="RakMagic, a fake client for SA-MP with a graphical UI that reads and writes NPC records and simulates a player. C++."></picture></a><a href="https://github.com/81Vm3/samp-onebot"><picture><source
+    media="(prefers-color-scheme: dark)" srcset="assets/profile/tile-samp-onebot-dark.svg"><img
+    src="assets/profile/tile-samp-onebot-light.svg" width="282" alt="samp-onebot, a SA-MP C++ plugin enabling developers to use the OneBot SDK in Pawn. C++."></picture></a><a href="https://github.com/81Vm3/cosmic"><picture><source
+    media="(prefers-color-scheme: dark)" srcset="assets/profile/tile-cosmic-dark.svg"><img
+    src="assets/profile/tile-cosmic-light.svg" width="282" alt="cosmic, a distributed RakSAMP bot matrix written in both Go and C++: a central server, sentry nodes that drive the bots, and a Bubble Tea TUI admin client."></picture></a><!-- parked for this version: TLD_Redux, eagle_eye, yinghua_spider (to show them again, delete this line and the line that closes the comment)
+<a href="https://github.com/81Vm3/TLD_Redux"><picture><source
+    media="(prefers-color-scheme: dark)" srcset="assets/profile/tile-tld-redux-dark.svg"><img
+    src="assets/profile/tile-tld-redux-light.svg" width="282" alt="TLD_Redux, a client-side ASI plugin for SA-MP with an in-game menu and bot functionality. C++."></picture></a><a href="https://github.com/81Vm3/eagle_eye"><picture><source
+    media="(prefers-color-scheme: dark)" srcset="assets/profile/tile-eagle-eye-dark.svg"><img
+    src="assets/profile/tile-eagle-eye-light.svg" width="282" alt="eagle_eye, a unified information-search layer for AI agents: one command searches across channels such as X, Xiaohongshu and Reddit. Python."></picture></a><a href="https://github.com/81Vm3/yinghua_spider"><picture><source
+    media="(prefers-color-scheme: dark)" srcset="assets/profile/tile-yinghua-spider-dark.svg"><img
+    src="assets/profile/tile-yinghua-spider-light.svg" width="282" alt="yinghua_spider (樱花动漫爬虫), a crawler for the Sakura Anime site built with bs4, with a PyQt5 desktop GUI. Python."></picture></a>
+--></p>
 
-# Hi There! 👋 I'm Blume
+### about
 
-> A Full-Stack Developer who loves backend engineering, distributed systems and AI agents.
+A Full-Stack Developer who loves backend engineering, distributed systems and AI agents.
 
----
+```text
+backend   go · c++ · python · fastapi · grpc · gin · gorm
+ai        langchain · langgraph · agno · rag · agents · langfuse
+ops       kubernetes · docker · opentelemetry · prometheus · gitlab ci · kafka · rabbitmq
+data      mysql · postgresql · pgvector · redis · elasticsearch · sqlite
+frontend  vue · typescript · javascript · tailwind · pinia · next.js
+```
 
-## 📊 GitHub Stats
+### what i'm working on
 
-<div align="center">
+- Distributed systems and microservices with Go and C++
+- Production-grade AI agents with LangGraph / LangChain
+- High-performance backend infrastructure and network programming
+- Learning new technologies
 
-![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=81Vm3&theme=radical)
+### get in touch
 
-![GitHub Trophies](https://trophy.ryglcloud.net/?username=81Vm3&theme=radical&no-frame=false&no-bg=false&margin-w=4&rank=-C,-%3F&column=-1)
+<img src="./img/miao.gif" width="128" height="128" align="right" alt="">
 
-![GitHub Streak](https://streak-stats.demolab.com?user=81Vm3&theme=radical&hide_border=false)
-
-</div>
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-![Skill Icons](https://skillicons.dev/icons?i=go,cpp,py,rust,docker,kubernetes,mysql,postgres,redis,kafka,rabbitmq,ts,js,vue,tailwind,git,linux&perline=9&theme=dark)
-
-</div>
-
-### Backend
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=flat&logo=fastapi) ![gRPC](https://img.shields.io/badge/gRPC-244C5A?style=flat&logo=google&logoColor=white) ![Gin](https://img.shields.io/badge/Gin-00ADD8?style=flat&logo=go&logoColor=white) ![GORM](https://img.shields.io/badge/GORM-005571?style=flat) ![Rust (Beginner)](https://img.shields.io/badge/Rust_(Beginner)-000000?style=flat&logo=rust&logoColor=white)
-
-### AI & ML
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat) ![LangGraph](https://img.shields.io/badge/LangGraph-121212?style=flat) ![Agno](https://img.shields.io/badge/Agno-1C3C3C?style=flat) ![RAG](https://img.shields.io/badge/RAG-FF6B6B?style=flat) ![Agents](https://img.shields.io/badge/Agents-FF6B6B?style=flat) ![Langfuse](https://img.shields.io/badge/Langfuse-0A0A0A?style=flat)
-
-### Microservices & DevOps
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white) ![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-000000?style=flat&logo=opentelemetry&logoColor=white) ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat&logo=prometheus&logoColor=white) ![GitLab CI/CD](https://img.shields.io/badge/GitLab_CI%2FCD-FC6D26?style=flat&logo=gitlab&logoColor=white) ![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat&logo=apachekafka&logoColor=white) ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat&logo=rabbitmq&logoColor=white)
-
-### Database
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat&logo=postgresql&logoColor=white) ![pgvector](https://img.shields.io/badge/pgvector-316192?style=flat) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white) ![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=flat&logo=elasticsearch&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
-
-### Frontend
-![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=flat&logo=vue.js&logoColor=4FC08D) ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white) ![Pinia](https://img.shields.io/badge/Pinia-2C3E50?style=flat&logo=vuedotjs&logoColor=4FC08D) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white)
-
----
-
-## 🌟 What I'm Working On
-
-- Building distributed systems and microservices with Go and C++
-- Developing production-grade AI Agents with LangGraph / LangChain
-- Exploring high-performance backend infrastructure and network programming
-- Learning and experimenting with new technologies
-
----
-
-## 📫 Get in touch
-
- <img src="./img/miao.gif"  width="128" height="128" align="right"/>
-
-- GitHub: https://github.com/81Vm3
-- Email: p3g4sus@foxmail.com
-- Bilibili: https://space.bilibili.com/95131565
+- GitHub: [@81Vm3](https://github.com/81Vm3)
+- Email: [p3g4sus@foxmail.com](mailto:p3g4sus@foxmail.com)
+- Bilibili: [space.bilibili.com/95131565](https://space.bilibili.com/95131565)
 - QQ: 3417512908
 
----
+<br clear="right">
 
-<div align="center">
-
-**"Code is like humor. When you have to explain it, it's bad."** - Cory House
-
-Made with ❤️ by Blume
-
-</div>
+<p align="center">
+  <sub>"Code is like humor. When you have to explain it, it's bad." — Cory House</sub>
+</p>
