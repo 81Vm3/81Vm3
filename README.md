@@ -6,13 +6,6 @@
   </picture>
 </p>
 
-<p align="center">
-  <a href="https://github.com/81Vm3">github</a> ·
-  <a href="mailto:p3g4sus@foxmail.com">email</a> ·
-  <a href="https://space.bilibili.com/95131565">bilibili</a> ·
-  <span>qq 3417512908</span>
-</p>
-
 <p align="center"><a href="https://github.com/81Vm3/RakMagic"><picture><source
     media="(prefers-color-scheme: dark)" srcset="assets/profile/tile-rakmagic-dark.svg"><img
     src="assets/profile/tile-rakmagic-light.svg" width="282" alt="RakMagic, a fake client for SA-MP with a graphical UI that reads and writes NPC records and simulates a player. C++."></picture></a><a href="https://github.com/81Vm3/samp-onebot"><picture><source
